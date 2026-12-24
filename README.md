@@ -1,5 +1,10 @@
 # AI Jobz — Intelligent Hiring Platform
 
+**Project page:** https://javidjs07.github.io/Ai-Job/
+
+**Keywords:** applicant tracking system, resume screening, nlp, spacy, sentence transformers, fastapi, nextjs, postgresql, redis, docker
+
+
 AI Jobz is a full-stack AI-powered resume screening and applicant tracking system (ATS). It uses NLP and machine learning to parse resumes, score candidates against job descriptions, and rank applicants automatically — built for modern, multi-user recruiting teams.
 
 Developed by **Javid**.
